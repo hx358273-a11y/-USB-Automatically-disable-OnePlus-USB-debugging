@@ -1,0 +1,6 @@
+id=oneplus_disable_adb 
+name=一加开机自动关闭 USB 调试 
+version=v1.0.0 
+versionCode=100 
+author=zako~
+description=在系统开机完成后自动关闭一加手机的 USB 调试（ADB）与开发者选项，并重置底层 persist USB 属性。Ciallo～(∠・ω< )⌒★GitHub:https://github.com/hx358273-a11y
